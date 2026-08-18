@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import {QuakeLogParser} from './parser/QuakeLogParser';
 
-const log = readFileSync('games.log', 'utf-8');
+const log = readFileSync('desafio-dev-junior/games.log', 'utf-8');
 
 const parser = new QuakeLogParser();
 

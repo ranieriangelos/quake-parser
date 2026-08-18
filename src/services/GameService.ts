@@ -30,6 +30,7 @@ export class GameService{
         const games = this.getGames();
 
         return this.rankingService.generateRanking(games);
+        
     }
     
     getReport(): void {
@@ -43,5 +44,9 @@ export class GameService{
                 kills: Object.fromEntries(game.kills),
             });
         }
+        
+        const ranking = this.getRanking();
+        console.log(ranking);
     }
+
 }
